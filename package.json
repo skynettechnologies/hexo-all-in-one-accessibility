@@ -1,0 +1,36 @@
+{
+  "name": "hexo-all-in-one-accessibility",
+  "version": "1.0.0",
+  "description": "Website accessibility widget for improving WCAG 2.0, 2.1, 2.2 and ADA compliance!",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "release": "standard-version",
+    "release:minor": "standard-version --release-as minor",
+    "release:patch": "standard-version --release-as patch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skynettechnologies/hexo-all-in-one-accessibility.git"
+  },
+  "keywords": [
+    "hexo",
+    "All in One Accessibility",
+    "ADA",
+    "All in One Accessibility gridsome",
+    "All in One Accessibility javascript",
+    "hexo Plugin All in One Accessibility",
+    "hexo-plugin-all-in-one-accessibility"
+  ],
+  "license": "MIT",
+  "author": "Skynet Technologies USA LLC <developer3@skynettechnologies.com>",
+  "bugs": {
+    "url": "https://github.com/skynettechnologies/hexo-all-in-one-accessibility/issues"
+  },
+  "homepage": "https://github.com/skynettechnologies/hexo-all-in-one-accessibility",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "node-html-parser": "^6.1.13",
+    "standard-version": "^9.5.0"
+  }
+}
